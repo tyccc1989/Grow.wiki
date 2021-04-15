@@ -1,1 +1,1 @@
-https://mpl1.androidfilehost.com/dl/RebUpKBgpPs_1YuPVys0Og/1617287270/17248734326145697863/PixelExperience_x2-10.0-20201224-1004-UNOFFICIAL.zip
+https://codeload.github.com/dinphy/Disable_Dm-Verity_ForceEncrypt/zip/refs/heads/master
