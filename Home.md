@@ -1,1 +1,1 @@
-https://doc-08-2g-docs.googleusercontent.com/docs/securesc/5nmh5ip0gvn7jfnpa8gtl37qm0vcqpie/rpng5fi5g3roe29u5khh7dm16loicih5/1618507350000/08631417027545871291/07135067482403567980Z/1ChI10o2KlWVh1ZhwY-b6RpJbXxdC4VFQ?e=download&nonce=db38cifnvi0ii&user=07135067482403567980Z&hash=7b3vsd53ea0n4nq4dfcg6ue0ahma50io
+https://codeload.github.com/smallevilbeast/wechat_pc_api/zip/refs/heads/master
