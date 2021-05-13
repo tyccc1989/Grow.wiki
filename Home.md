@@ -1,1 +1,1 @@
-https://codeload.github.com/smallevilbeast/wechat_pc_api/zip/refs/heads/master
+https://raw.githubusercontent.com/zxlie/FeHelper/master/apps/static/screenshot/crx/FeHelper.V2020.05.2810.crx
